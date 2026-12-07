@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <!--Tiny5 Duo Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>INPUT</title>
+        <style>
+        * {
+            box-sizing: border-box;
+        }
+
+            body{
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #17153b, #8a2be2);
+            color: #17153b;
+                text-align: center;
+            font-family: "Tiny5 Duo", Arial, sans-serif;
+            }
+
+        h1 {
+            margin: 24px 16px 18px;
+            color: #fff;
+            font-size: clamp(36px, 7vw, 72px);
+            letter-spacing: 4px;
+            text-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+            }
+
+        #entry-panel {
+            width: min(420px, calc(100% - 32px));
+                margin: 0 auto;
+            padding: 24px 32px;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.14);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(8px);
+            }
+
+        ol {
+                list-style-type: decimal;
+                list-style-position: inside;
+                padding-left: 0;
+            margin: 0 0 18px;
+            color: #fff;
+            font-size: 28px;
+            }
+
+        li {
+            margin: 10px 0;
+        }
+
+        input {
+            width: calc(100% - 45px);
+            height: 64px;
+            margin-left: 8px;
+            border: 3px solid #d6d1ff;
+            border-radius: 12px;
+            background: #fff;
+            color: #17153b;
+            font: 700 36px "Tiny5 Duo", Arial, sans-serif;
+            text-align: center;
+            text-transform: uppercase;
+            outline: none;
+            box-shadow: 0 5px 12px rgba(23, 21, 59, 0.18);
+        }
+
+        input:focus {
+            border-color: #ffd166;
+            box-shadow: 0 8px 18px rgba(255, 209, 102, 0.45);
+            }
+
+            .button{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 220px;
+            height: 72px;
+            margin-top: 18px;
+            border: 3px solid rgba(255, 255, 255, 0.25);
+            border-radius: 14px;
+            background: #17153b;
+            color: #fff;
+            font: 700 42px "Tiny5 Duo", Arial, sans-serif;
+                cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+            transition: 0.15s ease;
+            }
+
+            .button:hover{
+            transform: translateY(-3px);
+            background: #302b78;
+            box-shadow: 0 16px 34px rgba(0, 0, 0, 0.38);
+            }
+
+            button a,
+            button a:visited {
+            color: #fff;
+                text-decoration: none;
+            }
+        </style>
+    </head>
+        <body>
+            <h1>INPUT</h1>
+            <div id="entry-panel">
+                <ol id = "list">
+                    <li>
+                        <input id = "input1" type = "text">
+                    </li>
+                    <li>
+                        <input id = "input2" type = "text">
+                    </li>
+                    <li>
+                        <input id = "input3" type = "text">
+                    </li>
+                    <li>
+                        <input id = "input4" type = "text">
+                    </li>
+                    <li>
+                        <input id = "input5" type = "text">
+                    </li>
+                </ol>
+            </div>
+            
+            <a class= "button" href="game.html" onclick="submit()">DONE</a>
+            <script src = "input.js"></script>
+        </body>
+</html>
